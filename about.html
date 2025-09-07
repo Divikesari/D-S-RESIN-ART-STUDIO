@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - D & S Resin Art Studio</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 100%);
+      color: #4a3b3b;
+      overflow-x: hidden;
+    }
+nav {
+      background: linear-gradient(to right, #ffdadb, #ffe4e1, #ffd1e6);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f6c1c1;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+
+    nav .logo {
+      font-family: 'Great Vibes', cursive;
+      font-size: 32px;
+      color: #d64161;
+      user-select: none;
+    }
+    #nav-toggle {
+      display: none;
+    }
+    .nav-toggle-label {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      width: 30px;
+      height: 21px;
+      justify-content: space-between;
+    }
+
+    .nav-toggle-label span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background-color: #d64161;
+      border-radius: 3px;
+      transition: 0.3s;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      transition: max-height 0.3s ease-in-out;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #902750;
+      font-size: 17px;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #ff5e78;
+    }
+    @media (max-width: 768px) {
+      nav {
+        padding: 20px;
+      }
+      .nav-toggle-label {
+        display: flex;
+      }
+      nav ul {
+        flex-direction: column;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        gap: 15px;
+        padding-left: 0;
+        margin-top: 10px;
+        border-top: 1px solid #ffd1dc;
+        background-color: #fff0f5;
+        border-radius: 0 0 20px 20px;
+      }
+      #nav-toggle:checked + .nav-toggle-label + ul {
+        max-height: 500px; 
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav .logo {
+        font-size: 24px;
+      }
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 80px auto;
+      padding: 0 20px;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .about-section h1 {
+      font-size: 46px;
+      font-family: 'Great Vibes', cursive;
+      color: #d64161;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 19px;
+      line-height: 1.9;
+      color: #6e4c4c;
+      margin-bottom: 30px;
+    }
+
+    .highlight-box {
+      background-color: #fff;
+      padding: 35px;
+      border-radius: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      margin-top: 40px;
+      transition: transform 0.3s;
+    }
+
+    .highlight-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .highlight-box h2 {
+      font-size: 28px;
+      color: #902750;
+      margin-bottom: 20px;
+    }
+
+    .highlight-box ul {
+      list-style-type: disc;
+      text-align: left;
+      max-width: 700px;
+      margin: 0 auto;
+      padding-left: 20px;
+    }
+
+    .highlight-box li {
+      margin-bottom: 12px;
+      font-size: 17px;
+      color: #5f3d3d;
+    }
+
+    .team-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 60px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .team-card {
+      background: linear-gradient(to bottom, #fff0f5, #ffe6f1);
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 250px;
+      text-align: center;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .team-card:hover {
+      transform: scale(1.05);
+    }
+
+    .team-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #ffd1dc;
+    }
+
+    .team-card h3 {
+      color: #d64161;
+      font-size: 21px;
+      margin-bottom: 5px;
+    }
+
+    .team-card p {
+      font-size: 15px;
+      color: #6e4c4c;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">D & S Resin Art Studio</div>
+    <input type="checkbox" id="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="collections.html">Gallery</a></li>
+      <li><a href="workshop.html">Workshops</a></li>
+      <li><a href="testimonal.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="about-section">
+    <h1>About Us</h1>
+    <p>
+      Welcome to <strong>D & S Resin Art Studio</strong> — a world of vibrant creativity and timeless artistry. We specialize in unique resin-based artworks that are handcrafted with love and imagination. From custom-made coasters to personalized keepsakes, our creations are more than products — they're experiences.
+    </p>
+    <p>
+      Every piece is a reflection of our passion for color, design, and storytelling through resin. We believe in blending functionality with aesthetics to bring joy and inspiration into every space.
+    </p>
+
+    <div class="highlight-box">
+      <h2>What Makes Us Special</h2>
+      <ul>
+        <li>Handcrafted with love using premium quality resin.</li>
+        <li>Personalized designs for all occasions.</li>
+        <li>Eco-conscious materials and packaging.</li>
+        <li>One-of-a-kind gifts that last forever.</li>
+        <li>Dedicated customer service and satisfaction.</li>
+      </ul>
+    </div>
+
+    <div class="team-section">
+      <div class="team-card">
+        <img src="./mahi.jpeg" alt="Founder" />
+        <h3>Divya</h3>
+        <p>Creative Head & Designer</p>
+      </div>
+      <div class="team-card">
+        <img src="./mahi.jpeg" alt="Founder" />
+        <h3>Divya</h3>
+        <p>Marketing & Operations</p>
+      </div>
+    </div>
+  </div>
+
+    <footer style="background: linear-gradient(to right, #ffe4e1, #ffd1e6); padding: 40px 20px; color: #6b4c4c; font-family: 'Quicksand', sans-serif; border-top: 2px solid #f6c1c1;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+      <div style="flex: 1 1 250px;">
+        <h3 style="font-family: 'Great Vibes', cursive; font-size: 28px; color: #d64161;">D & S Resin Art Studio</h3>
+        <p style="margin-top: 10px; font-size: 16px;">
+          Creating handmade resin art with passion and elegance. Explore our world of glossy textures and vibrant colors.
+        </p>
+      </div>
+      <div style="flex: 1 1 200px;">
+        <h4 style="margin-bottom: 15px; color: #a63a57;">Quick Links</h4>
+        <ul style="list-style: none; padding: 0; line-height: 2;">
+          <li><a href="about.html" style="text-decoration: none; color: #6b4c4c;">About Us</a></li>
+          <li><a href="collections.html" style="text-decoration: none; color: #6b4c4c;">Gallery</a></li>
+          <li><a href="workshop.html" style="text-decoration: none; color: #6b4c4c;">Workshops</a></li>
+          <li><a href="contact.html" style="text-decoration: none; color: #6b4c4c;">Contact</a></li>
+        </ul>
+      </div>
+<div style="flex: 1 1 200px;">
+  <h4 style="margin-bottom: 15px; color: #a63a57;">Follow Us</h4>
+  <div style="display: flex; gap: 15px; font-size: 30px;">
+    <a href="https://www.instagram.com/ds_resin_art_studio?igsh=MTU2M2Z1c3d6ZDh6Mg==" target="_blank" style="color: #d64161;" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.facebook.com/" target="_blank" style="color: #d64161;" title="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.pinterest.com/" target="_blank" style="color: #d64161;" title="Pinterest">
+      <i class="fab fa-pinterest"></i>
+    </a>
+    <a href="mailto:contact@resinartstudio.com" style="color: #d64161;" title="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+</div>
+  </div>
+
+    <div style="text-align: center; margin-top: 30px; font-size: 14px; border-top: 1px solid #f0b6c1; padding-top: 20px; color: #855c5c;">
+      &copy; 2025 D & S Resin Art Studio. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

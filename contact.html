@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - D & S Resin Art Studio</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #fff8fa;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background: linear-gradient(to right, #ffdadb, #ffe4e1, #ffd1e6);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f6c1c1;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-family: 'Great Vibes', cursive;
+      font-size: 32px;
+      color: #d64161;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #902750;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #ff5e78;
+    }
+
+    .menu-icon {
+      display: none;
+      cursor: pointer;
+      font-size: 30px;
+      color: #902750;
+    }
+
+    #menu-toggle {
+      display: none;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 500px;
+      margin: 50px auto;
+      background: white;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .contact-form {
+      flex: 1 1 100%;
+      padding: 30px;
+    }
+
+    .contact-form h2 {
+      font-size: 24px;
+      color: #d64161;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-form label {
+      font-weight: 600;
+      color: #555;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 10px;
+      border: 2px solid #ffcad4;
+      border-radius: 8px;
+      font-size: 14px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      background-color: #d64161;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background-color: #902750;
+    }
+
+    .success-message {
+      display: none;
+      text-align: center;
+      margin-top: 10px;
+      color: green;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ffe4ec;
+      color: #902750;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+    @media (max-width: 991px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .menu-icon {
+        display: block;
+        position: absolute;
+        top: 22px;
+        right: 40px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        background-color: #ffe4ec;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        display: none;
+        padding: 20px;
+        gap: 10px;
+        z-index: 99;
+      }
+
+      #menu-toggle:checked + .menu-icon + .nav-links {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .logo {
+        font-size: 26px;
+      }
+
+      .contact-form {
+        padding: 20px;
+      }
+
+      .contact-form h2 {
+        font-size: 20px;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        font-size: 13px;
+      }
+
+      .contact-form button {
+        font-size: 13px;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">D & S Resin Art Studio</div>
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="collections.html">Explore</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="workshop.html">Workshops</a></li>
+      <li><a href="testimonal.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-container">
+    <div class="contact-form">
+      <h2>Get in Touch With Us</h2>
+      <form>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send Message</button>
+        <div class="success-message" id="successMessage">Your message has been successfully submitted!</div>
+      </form>
+    </div>
+  </div>
+  <footer style="background: linear-gradient(to right, #ffe4e1, #ffd1e6); padding: 40px 20px; color: #6b4c4c; font-family: 'Quicksand', sans-serif; border-top: 2px solid #f6c1c1;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+      <div style="flex: 1 1 250px;">
+        <h3 style="font-family: 'Great Vibes', cursive; font-size: 28px; color: #d64161;">D & S Resin Art Studio</h3>
+        <p style="margin-top: 10px; font-size: 16px;">
+          Creating handmade resin art with passion and elegance. Explore our world of glossy textures and vibrant colors.
+        </p>
+      </div>
+      <div style="flex: 1 1 200px;">
+        <h4 style="margin-bottom: 15px; color: #a63a57;">Quick Links</h4>
+        <ul style="list-style: none; padding: 0; line-height: 2;">
+          <li><a href="about.html" style="text-decoration: none; color: #6b4c4c;">About Us</a></li>
+          <li><a href="collections.html" style="text-decoration: none; color: #6b4c4c;">Gallery</a></li>
+          <li><a href="workshop.html" style="text-decoration: none; color: #6b4c4c;">Workshops</a></li>
+          <li><a href="contact.html" style="text-decoration: none; color: #6b4c4c;">Contact</a></li>
+        </ul>
+      </div>
+<div style="flex: 1 1 200px;">
+  <h4 style="margin-bottom: 15px; color: #a63a57;">Follow Us</h4>
+  <div style="display: flex; gap: 15px; font-size: 30px;">
+    <a href="https://www.instagram.com/ds_resin_art_studio?igsh=MTU2M2Z1c3d6ZDh6Mg==" target="_blank" style="color: #d64161;" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.facebook.com/" target="_blank" style="color: #d64161;" title="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.pinterest.com/" target="_blank" style="color: #d64161;" title="Pinterest">
+      <i class="fab fa-pinterest"></i>
+    </a>
+    <a href="mailto:contact@resinartstudio.com" style="color: #d64161;" title="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+</div>
+  </div>
+
+    <div style="text-align: center; margin-top: 30px; font-size: 14px; border-top: 1px solid #f0b6c1; padding-top: 20px; color: #855c5c;">
+      &copy; 2025 D & S Resin Art Studio. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

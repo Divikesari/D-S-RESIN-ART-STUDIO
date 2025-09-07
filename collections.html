@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Our Collection - D & S Resin Art Studio</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to right, #fff3f0, #fceae8);
+      color: #4a3b3b;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background-color: #fff0f5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Great Vibes', cursive;
+      font-size: 30px;
+      color: #d64161;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #902750;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #ff5e78;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background-color: #902750;
+      margin: 4px 0;
+      transition: 0.4s;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      color: #d64161;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+
+    p.intro {
+      text-align: center;
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      color: #6e4c4c;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px 60px;
+    }
+
+    .card {
+      background: #fffafa;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      color: #902750;
+      margin-bottom: 10px;
+    }
+
+    .card-description {
+      font-size: 15px;
+      color: #6e4c4c;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #fff0f5;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 10px 0;
+        box-shadow: 0 8px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      p.intro {
+        font-size: 16px;
+        padding: 0 10px;
+      }
+
+      .card img {
+        height: 180px;
+      }
+    }
+    @media (max-width: 480px) {
+      .logo {
+        font-size: 24px;
+      }
+      .card-title {
+        font-size: 16px;
+      }
+      .card-description {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+     <div class="logo">D & S Resin Art Studio</div>
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="collections.html">Gallery</a></li>
+      <li><a href="workshop.html">Workshops</a></li>
+      <li><a href="testimonal.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <h1>Explore Our Collection</h1>
+  <p class="intro">
+    Discover our handcrafted resin masterpieces — from elegant home décor to personalized keepsakes. Each piece is a unique blend of creativity, color, and craftsmanship.
+  </p>
+
+  <div class="collection-grid">
+     <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ5fw_V-XCVatWVX7Cm84OlZtEUzBcGChxNzuVfRDTdN3kRF-1Nw-k6vv0J8vY7F-ocY&usqp=CAU" alt="Coasters">
+      <div class="card-content">
+        <div class="card-title">Elegant Coasters</div>
+        <div class="card-description">Stylish, protective, and colorful — perfect for your living room or office.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.etsystatic.com/20602380/r/il/3449f1/2407416701/il_fullxfull.2407416701_8rxe.jpg" alt="Wall Art">
+      <div class="card-content">
+        <div class="card-title">Wall Art</div>
+        <div class="card-description">Stunning wall pieces that bring color and charm to your space.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxees9AUneoJx86svueznPrlZy2PnJNbHsFA&s" alt="Serving Trays">
+      <div class="card-content">
+        <div class="card-title">Serving Trays</div>
+        <div class="card-description">Functional beauty made with resin — serve in style or gift with grace.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://bbdgifts.com/cdn/shop/products/WhatsAppImage2023-02-03at09.33.26.jpg?v=1741972550" alt="Keychains">
+      <div class="card-content">
+        <div class="card-title">Custom Keychains</div>
+        <div class="card-description">Cute, compact, and custom-made to reflect your personality.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://5.imimg.com/data5/ANDROID/Default/2022/8/PZ/WR/GU/54595542/product-jpeg-500x500.jpg" alt="Photo Frames">
+      <div class="card-content">
+        <div class="card-title">Photo Frames</div>
+        <div class="card-description">Preserve your favorite memories in style with a glossy resin finish.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2UzDRNg6wPFZFZbf-0dn5kaM8MhL0BBlq32nub45ZzchvHtFRjVatqQqEGzAZgrTwg84&usqp=CAU" alt="Jewelry">
+      <div class="card-content">
+        <div class="card-title">Resin Jewelry</div>
+        <div class="card-description">Artistic earrings, pendants, and bracelets made with care and color.</div>
+      </div>
+    </div>
+    <div class="card">
+    <img src="https://i.pinimg.com/736x/23/fc/fc/23fcfc8c52b5b81b6a67ee56b293b8e6.jpg" alt="Name Plates">
+    <div class="card-content">
+      <div class="card-title">Customized Name Plates</div>
+      <div class="card-description">Add a personal touch to your home or gift with these handcrafted name plates.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfkdMJflSjZww2syVPqwj8e072R3QcXP0-JA&s" alt="Wedding Preservatives">
+    <div class="card-content">
+      <div class="card-title">Wedding Keepsakes</div>
+      <div class="card-description">Preserve your wedding flowers and mementos beautifully in resin forever.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://i.pinimg.com/736x/86/ba/30/86ba30620c2c403b6f590e8d57e222c9.jpg" alt="Wedding Cards">
+    <div class="card-content">
+      <div class="card-title">Wedding Card Resin Frames</div>
+      <div class="card-description">Turn your wedding invitation into a stunning, timeless resin piece.</div>
+    </div>
+  </div>
+  </div>
+    <footer style="background: linear-gradient(to right, #ffe4e1, #ffd1e6); padding: 40px 20px; color: #6b4c4c; font-family: 'Quicksand', sans-serif; border-top: 2px solid #f6c1c1;">
+    <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+      <div style="flex: 1 1 250px;">
+        <h3 style="font-family: 'Great Vibes', cursive; font-size: 28px; color: #d64161;">D & S Resin Art Studio</h3>
+        <p style="margin-top: 10px; font-size: 16px;">
+          Creating handmade resin art with passion and elegance. Explore our world of glossy textures and vibrant colors.
+        </p>
+      </div>
+      <div style="flex: 1 1 200px;">
+        <h4 style="margin-bottom: 15px; color: #a63a57;">Quick Links</h4>
+        <ul style="list-style: none; padding: 0; line-height: 2;">
+          <li><a href="about.html" style="text-decoration: none; color: #6b4c4c;">About Us</a></li>
+          <li><a href="collections.html" style="text-decoration: none; color: #6b4c4c;">Gallery</a></li>
+          <li><a href="workshop.html" style="text-decoration: none; color: #6b4c4c;">Workshops</a></li>
+          <li><a href="contact.html" style="text-decoration: none; color: #6b4c4c;">Contact</a></li>
+        </ul>
+      </div>
+<div style="flex: 1 1 200px;">
+  <h4 style="margin-bottom: 15px; color: #a63a57;">Follow Us</h4>
+  <div style="display: flex; gap: 15px; font-size: 30px;">
+    <a href="https://www.instagram.com/ds_resin_art_studio?igsh=MTU2M2Z1c3d6ZDh6Mg==" target="_blank" style="color: #d64161;" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.facebook.com/" target="_blank" style="color: #d64161;" title="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.pinterest.com/" target="_blank" style="color: #d64161;" title="Pinterest">
+      <i class="fab fa-pinterest"></i>
+    </a>
+    <a href="mailto:contact@resinartstudio.com" style="color: #d64161;" title="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+</div>
+  </div>
+    <div style="text-align: center; margin-top: 30px; font-size: 14px; border-top: 1px solid #f0b6c1; padding-top: 20px; color: #855c5c;">
+      &copy; 2025 D & S Resin Art Studio. All rights reserved.
+    </div>
+  </footer>
+
+
+</body>
+</html>
